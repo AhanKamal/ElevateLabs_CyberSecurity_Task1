@@ -1,0 +1,45 @@
+# Nmap 7.99 scan initiated Sun May 31 18:19:18 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sS -oN scan_results.txt 192.168.1.0/24
+Nmap scan report for Unit (192.168.1.1)
+Host is up (0.0100s latency).
+Not shown: 988 filtered tcp ports (no-response), 2 filtered tcp ports (port-unreach)
+PORT      STATE  SERVICE
+22/tcp    closed ssh
+443/tcp   open   https
+8099/tcp  closed unknown
+49152/tcp closed unknown
+49153/tcp closed unknown
+49154/tcp closed unknown
+49156/tcp closed unknown
+49159/tcp closed unknown
+49160/tcp closed unknown
+49163/tcp closed unknown
+MAC Address: 2C:C1:F4:86:20:D1 (Nokia Solutions and Networks India Private Limited)
+
+Nmap scan report for 192.168.1.2
+Host is up (0.11s latency).
+All 1000 scanned ports on 192.168.1.2 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 8E:30:58:56:3F:46 (Unknown)
+
+Nmap scan report for 192.168.1.4
+Host is up (0.13s latency).
+All 1000 scanned ports on 192.168.1.4 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 8A:6A:DB:21:2A:67 (Unknown)
+
+Nmap scan report for 192.168.1.6
+Host is up (0.021s latency).
+All 1000 scanned ports on 192.168.1.6 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: D2:67:E8:20:CC:47 (Unknown)
+
+Nmap scan report for 192.168.1.12
+Host is up (0.00023s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+5357/tcp open  wsdapi
+
+# Nmap done at Sun May 31 18:22:41 2026 -- 256 IP addresses (5 hosts up) scanned in 203.92 seconds
